@@ -1,0 +1,586 @@
+{
+  "nianetvae_per_maintenance": [
+    {
+      "detected": false,
+      "event_id": "#1",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-04-12 11:50:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#2+#3",
+      "lead_minutes": 120.0,
+      "matched_episode_id": 126,
+      "observations": 597,
+      "start": "2020-04-18 00:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#4",
+      "lead_minutes": 31.683333333333334,
+      "matched_episode_id": 134,
+      "observations": 192,
+      "start": "2020-04-29 03:20:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#5",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-04-29 22:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": false,
+      "event_id": "#6",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-05-13 14:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#7",
+      "lead_minutes": 120.0,
+      "matched_episode_id": 151,
+      "observations": 727,
+      "start": "2020-05-18 05:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#8",
+      "lead_minutes": 119.96666666666667,
+      "matched_episode_id": 155,
+      "observations": 727,
+      "start": "2020-05-19 10:10:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#9+#10",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 225,
+      "start": "2020-05-19 22:10:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#11",
+      "lead_minutes": 87.61666666666666,
+      "matched_episode_id": 166,
+      "observations": 727,
+      "start": "2020-05-23 09:50:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#12+#13",
+      "lead_minutes": 100.98333333333333,
+      "matched_episode_id": 174,
+      "observations": 727,
+      "start": "2020-05-29 23:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#14",
+      "lead_minutes": 112.53333333333333,
+      "matched_episode_id": 177,
+      "observations": 727,
+      "start": "2020-06-01 15:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#15",
+      "lead_minutes": 119.9,
+      "matched_episode_id": 180,
+      "observations": 726,
+      "start": "2020-06-03 10:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#16+#17+#18",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-06-05 10:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#19",
+      "lead_minutes": 96.26666666666667,
+      "matched_episode_id": 220,
+      "observations": 583,
+      "start": "2020-07-08 17:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#20",
+      "lead_minutes": 119.91666666666667,
+      "matched_episode_id": 234,
+      "observations": 726,
+      "start": "2020-07-15 14:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#21",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 0,
+      "start": "2020-07-17 04:30:00",
+      "ttd_detected": false
+    }
+  ],
+  "nianetvae_static": [
+    {
+      "detected": false,
+      "event_id": "#1",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-04-12 11:50:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": false,
+      "event_id": "#2+#3",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 597,
+      "start": "2020-04-18 00:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#4",
+      "lead_minutes": 31.683333333333334,
+      "matched_episode_id": 108,
+      "observations": 192,
+      "start": "2020-04-29 03:20:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#5",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-04-29 22:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": false,
+      "event_id": "#6",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-05-13 14:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#7",
+      "lead_minutes": 120.0,
+      "matched_episode_id": 124,
+      "observations": 727,
+      "start": "2020-05-18 05:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#8",
+      "lead_minutes": 119.96666666666667,
+      "matched_episode_id": 128,
+      "observations": 727,
+      "start": "2020-05-19 10:10:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#9+#10",
+      "lead_minutes": 37.1,
+      "matched_episode_id": 129,
+      "observations": 225,
+      "start": "2020-05-19 22:10:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#11",
+      "lead_minutes": 119.98333333333333,
+      "matched_episode_id": 133,
+      "observations": 727,
+      "start": "2020-05-23 09:50:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#12+#13",
+      "lead_minutes": 81.5,
+      "matched_episode_id": 145,
+      "observations": 727,
+      "start": "2020-05-29 23:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#14",
+      "lead_minutes": 105.91666666666667,
+      "matched_episode_id": 148,
+      "observations": 727,
+      "start": "2020-06-01 15:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#15",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-06-03 10:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#16+#17+#18",
+      "lead_minutes": 119.86666666666666,
+      "matched_episode_id": 155,
+      "observations": 726,
+      "start": "2020-06-05 10:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#19",
+      "lead_minutes": 96.26666666666667,
+      "matched_episode_id": 246,
+      "observations": 583,
+      "start": "2020-07-08 17:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#20",
+      "lead_minutes": 119.91666666666667,
+      "matched_episode_id": 263,
+      "observations": 726,
+      "start": "2020-07-15 14:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#21",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 0,
+      "start": "2020-07-17 04:30:00",
+      "ttd_detected": false
+    }
+  ],
+  "vae_per_maintenance": [
+    {
+      "detected": false,
+      "event_id": "#1",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-04-12 11:50:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": false,
+      "event_id": "#2+#3",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 597,
+      "start": "2020-04-18 00:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#4",
+      "lead_minutes": 27.216666666666665,
+      "matched_episode_id": 117,
+      "observations": 192,
+      "start": "2020-04-29 03:20:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#5",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-04-29 22:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": false,
+      "event_id": "#6",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-05-13 14:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#7",
+      "lead_minutes": 120.0,
+      "matched_episode_id": 131,
+      "observations": 727,
+      "start": "2020-05-18 05:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#8",
+      "lead_minutes": 119.96666666666667,
+      "matched_episode_id": 134,
+      "observations": 727,
+      "start": "2020-05-19 10:10:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#9+#10",
+      "lead_minutes": 37.1,
+      "matched_episode_id": 135,
+      "observations": 225,
+      "start": "2020-05-19 22:10:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#11",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 727,
+      "start": "2020-05-23 09:50:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#12+#13",
+      "lead_minutes": 102.3,
+      "matched_episode_id": 152,
+      "observations": 727,
+      "start": "2020-05-29 23:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#14",
+      "lead_minutes": 115.0,
+      "matched_episode_id": 156,
+      "observations": 727,
+      "start": "2020-06-01 15:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#15",
+      "lead_minutes": 119.9,
+      "matched_episode_id": 160,
+      "observations": 726,
+      "start": "2020-06-03 10:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#16+#17+#18",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-06-05 10:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#19",
+      "lead_minutes": 96.26666666666667,
+      "matched_episode_id": 222,
+      "observations": 583,
+      "start": "2020-07-08 17:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#20",
+      "lead_minutes": 119.91666666666667,
+      "matched_episode_id": 236,
+      "observations": 726,
+      "start": "2020-07-15 14:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#21",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 0,
+      "start": "2020-07-17 04:30:00",
+      "ttd_detected": false
+    }
+  ],
+  "vae_static": [
+    {
+      "detected": false,
+      "event_id": "#1",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-04-12 11:50:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": false,
+      "event_id": "#2+#3",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 597,
+      "start": "2020-04-18 00:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#4",
+      "lead_minutes": 23.583333333333332,
+      "matched_episode_id": 86,
+      "observations": 192,
+      "start": "2020-04-29 03:20:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#5",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-04-29 22:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": false,
+      "event_id": "#6",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-05-13 14:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#7",
+      "lead_minutes": 120.0,
+      "matched_episode_id": 98,
+      "observations": 727,
+      "start": "2020-05-18 05:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#8",
+      "lead_minutes": 119.96666666666667,
+      "matched_episode_id": 102,
+      "observations": 727,
+      "start": "2020-05-19 10:10:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#9+#10",
+      "lead_minutes": 37.1,
+      "matched_episode_id": 103,
+      "observations": 225,
+      "start": "2020-05-19 22:10:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#11",
+      "lead_minutes": 119.98333333333333,
+      "matched_episode_id": 106,
+      "observations": 727,
+      "start": "2020-05-23 09:50:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#12+#13",
+      "lead_minutes": 81.5,
+      "matched_episode_id": 120,
+      "observations": 727,
+      "start": "2020-05-29 23:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#14",
+      "lead_minutes": 103.43333333333334,
+      "matched_episode_id": 124,
+      "observations": 727,
+      "start": "2020-06-01 15:00:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#15",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-06-03 10:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": false,
+      "event_id": "#16+#17+#18",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 726,
+      "start": "2020-06-05 10:00:00",
+      "ttd_detected": false
+    },
+    {
+      "detected": true,
+      "event_id": "#19",
+      "lead_minutes": 96.26666666666667,
+      "matched_episode_id": 218,
+      "observations": 583,
+      "start": "2020-07-08 17:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": true,
+      "event_id": "#20",
+      "lead_minutes": 119.91666666666667,
+      "matched_episode_id": 238,
+      "observations": 726,
+      "start": "2020-07-15 14:30:00",
+      "ttd_detected": true
+    },
+    {
+      "detected": false,
+      "event_id": "#21",
+      "lead_minutes": null,
+      "matched_episode_id": null,
+      "observations": 0,
+      "start": "2020-07-17 04:30:00",
+      "ttd_detected": false
+    }
+  ]
+}

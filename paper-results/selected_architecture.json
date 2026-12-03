@@ -1,0 +1,71 @@
+{
+  "architecture": {
+    "activation": "selu",
+    "decoder_hidden_dims": [
+      48,
+      66,
+      90
+    ],
+    "encoder_hidden_dims": [
+      83,
+      66,
+      37
+    ],
+    "genome": [
+      0.42903073173058576,
+      0.4893940969207746,
+      0.8085102732572289,
+      0.5159528189978844,
+      0.40987677187445953,
+      0.5589752440931403
+    ],
+    "input_dim": 90,
+    "label": "nsga3_gru_3x3_latent37",
+    "latent_dim": 37,
+    "mapping_version": "metropt_six_gene_v1",
+    "model_kind": "recurrent_vae",
+    "recurrent_cell": "GRU",
+    "sequence_length": 200,
+    "source": "nsga3"
+  },
+  "candidate_count": 4500,
+  "completed_at": "2026-09-10T09:20:37.743184+00:00",
+  "execution_budget": {
+    "max_generations": 100,
+    "max_time": "90:00:00"
+  },
+  "genome": [
+    0.42903073173058576,
+    0.4893940969207746,
+    0.8085102732572289,
+    0.5159528189978844,
+    0.40987677187445953,
+    0.5589752440931403
+  ],
+  "pareto_candidate_count": 1398,
+  "pymoo_result": {
+    "completed_generations": 100,
+    "evaluations": 4500,
+    "next_generation": 101,
+    "resumed_from_generation": 75,
+    "stop_reason": "generation_budget",
+    "termination_message": "None"
+  },
+  "schema_version": "1.0",
+  "search_contract_fingerprint": "f9e9658463cd34183f45a2e38a58de6f2010e45a6d1f1922e665a3da42267573",
+  "selected_candidate_id": 862,
+  "selected_distance": 0.24799917774453026,
+  "selected_objectives": {
+    "obj_error": 0.9494609020020158,
+    "obj_level": 0.36635635131264255,
+    "obj_stability": 0.07273227997388737
+  },
+  "selection_method": "pareto_weighted_ideal_distance",
+  "study_id": "metropt_controlled_v7",
+  "valid_candidate_count": 4500,
+  "weights": [
+    0.30000000000000004,
+    0.35000000000000003,
+    0.35000000000000003
+  ]
+}

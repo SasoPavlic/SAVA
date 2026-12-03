@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from .artifacts import StudyArtifactStore, read_json
-from .config import DEFAULT_WORKFLOWS, StudyConfig, load_study_config
+from .config import SUPPORTED_WORKFLOWS, StudyConfig, load_study_config
 from .dataloaders.metropt import PreparedMetroPTData, metropt_file_hash, prepare_metropt
 from .experiments import WorkflowRunner, build_comparison
 from .search import SearchEngine
@@ -48,12 +48,23 @@ def _parser() -> argparse.ArgumentParser:
         help="Fingerprint independently calculated inside the donor runtime image.",
     )
 
+    controls = subcommands.add_parser(
+        "import-controls", help="Import verified frozen initial models for the two VAE controls."
+    )
+    controls.add_argument("--from-study-root", required=True)
+    controls.add_argument("--reference", required=True, help="Pinned donor identity JSON.")
+
+    combined = subcommands.add_parser(
+        "compare-controls", help="Export four VAE conditions with original donor provenance."
+    )
+    combined.add_argument("--from-study-root", required=True)
+
     run = subcommands.add_parser("run", help="Run/resume a controlled workflow.")
-    run.add_argument("--workflow", required=True, choices=DEFAULT_WORKFLOWS)
+    run.add_argument("--workflow", required=True, choices=SUPPORTED_WORKFLOWS)
     run.add_argument("--cycle-id", type=int, default=None, help="Run exactly one cycle.")
 
     finalize = subcommands.add_parser("finalize", help="Combine completed cycle artifacts.")
-    finalize.add_argument("--workflow", required=True, choices=DEFAULT_WORKFLOWS)
+    finalize.add_argument("--workflow", required=True, choices=SUPPORTED_WORKFLOWS)
 
     subcommands.add_parser("run-all", help="Search, run all five workflows, compare, and validate.")
     subcommands.add_parser("compare", help="Build the cross-workflow comparison table.")
@@ -158,6 +169,14 @@ def main(argv: list[str] | None = None) -> int:
                 donor_search_runtime_fingerprint=args.donor_search_runtime_fingerprint,
             )
         )
+    elif args.command == "import-controls":
+        from .experiments.controls import import_controls
+
+        _emit(import_controls(config, prepared, store, args.from_study_root, args.reference))
+    elif args.command == "compare-controls":
+        from .experiments.control_comparison import export_control_comparison
+
+        _emit(export_control_comparison(config, prepared, store, args.from_study_root))
     elif args.command == "run":
         runner = WorkflowRunner(config, prepared, store)
         if args.cycle_id is None:

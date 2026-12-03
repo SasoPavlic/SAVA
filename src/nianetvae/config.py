@@ -74,6 +74,10 @@ DEFAULT_WORKFLOWS = (
 )
 
 
+CONTROL_WORKFLOWS = ("nianetvae_static", "vae_per_maintenance")
+SUPPORTED_WORKFLOWS = (*DEFAULT_WORKFLOWS, *CONTROL_WORKFLOWS)
+
+
 @dataclass(frozen=True)
 class DataConfig:
     input_path: str = "data/metropt_dataset/MetroPT3.csv"
@@ -249,7 +253,7 @@ class StudyConfig:
             raise ValueError("Only phases 0 and 1 may be eligible for training/testing.")
         if not self.workflows:
             raise ValueError("At least one controlled workflow must be enabled.")
-        unknown = sorted(set(self.workflows) - set(DEFAULT_WORKFLOWS))
+        unknown = sorted(set(self.workflows) - set(SUPPORTED_WORKFLOWS))
         if unknown:
             raise ValueError(f"Unsupported workflows: {unknown}.")
         if len(set(self.workflows)) != len(self.workflows):
@@ -434,7 +438,8 @@ def load_study_config(path: str | Path) -> StudyConfig:
     source = Path(path).expanduser().resolve()
     if not source.is_file():
         raise FileNotFoundError(f"Study configuration not found: {source}")
-    payload = yaml.safe_load(source.read_text(encoding="utf-8")) or {}
+    content = source.read_text(encoding="utf-8")
+    payload = (json.loads(content) if source.suffix == ".json" else yaml.safe_load(content)) or {}
     if not isinstance(payload, dict):
         raise ValueError("Study configuration must be a YAML mapping.")
     allowed = {"schema_version", "study_name", "workflows", *_SECTIONS}

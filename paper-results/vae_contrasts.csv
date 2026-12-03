@@ -1,0 +1,5 @@
+comparison,from,to,delta_recall,delta_coverage_percent,delta_alarm_islands,delta_far_per_day,delta_precision,delta_f1,delta_ttd_minutes,delta_detected_failures,same_detected_failure_set,common_detected_failures,mean_warning_delta_common_failures_minutes
+Fixed architecture: adaptation,vae_static,vae_per_maintenance,0.0,-5.488946108735355,-35,-0.2789365717711094,0.002526954177897573,0.004624735729386889,3.9907407407407476,0,False,8,4.499999999999999
+Selected architecture: adaptation,nianetvae_static,nianetvae_per_maintenance,0.0,-7.2316888977695015,-83,-0.6332614061830588,0.006734826355079517,0.012313809269479545,7.666666666666657,0,False,8,-0.783333333333335
+Static policy: architecture,vae_static,nianetvae_static,0.0625,3.0149197210983303,24,0.17339300407393266,0.00105769558838582,0.0021501725796412643,3.914444444444456,1,False,9,1.1759259259259263
+Adapted policy: architecture,vae_per_maintenance,nianetvae_per_maintenance,0.0625,1.272176932064184,-24,-0.18093183033801674,0.005265567765567764,0.00983924611973392,7.5903703703703655,1,False,8,0.08541666666666714

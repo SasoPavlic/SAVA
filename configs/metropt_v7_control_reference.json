@@ -1,0 +1,48 @@
+{
+  "architecture_hashes": {
+    "nianetvae_static": "5000bf6683726a4cda0b5599eeb8b1946ec0a285c9390442c299693bb729a68f",
+    "vae_per_maintenance": "e3c889dd9dd8af8d9521bbfbfcf7f64d0000d43d40a566ea7803ccd31b69793c"
+  },
+  "donor_artifact_sha256": {
+    "search/search_manifest.json": "9f5f27807073b04307256a45f7eed3e2a9e384fe428c35f0d7f6e264ce8b9d7b",
+    "search/selected_architecture.json": "d949787dfeedc24a01fd8a27de94aa44350a42d05d3de3b0ae6e1d7f88bc2dfd",
+    "shared/data_contract.json": "ea89b97efbb7775bb4c4db7a0df0c03726553eb4e8e97a02da74cd8cd9e24739",
+    "shared/resolved_config.json": "0333307c3de6b205cd604bbb6c191dda98279262dec8b14e5cc14f27115451e6",
+    "study_manifest.json": "3b8d65a82edc51abfa9ae6a71a0e8e9b117e8c5ea04b78b1db6bcbd82bccdf25",
+    "validation_report.json": "45d4dd2705603e204015fd4548fc2ed604c00eac19b4bd13f568a9c062a72332",
+    "workflows/nianetvae_per_maintenance/cycles/cycle_00/calibration.json": "ea6712b417a95383ea8eb1372a68891602eb3ce852c38c1081e23586dec8a76c",
+    "workflows/nianetvae_per_maintenance/cycles/cycle_00/cycle_result.json": "bc0a33adce9e52ff7046b518ec0da72dd9e6a8a2df57ef92dfbe788cb6b0640e",
+    "workflows/nianetvae_per_maintenance/cycles/cycle_00/predictions.csv": "25d98c3e00acb9d2c8101f88949395813a999ba069951c959fd3ab88bdcfa5a7",
+    "workflows/nianetvae_per_maintenance/models/cycle_00.pt": "3aa2407ca9f6e65a759fd512c0e0853d74f9768e890141c7a7b1c24c06959f94",
+    "workflows/nianetvae_per_maintenance/run_manifest.json": "58d51bf07cf916cbe1dff879cbaa6856a8b5598659c0c92000ca0f7cf78a5d99",
+    "workflows/vae_static/cycles/cycle_00/calibration.json": "d5a73e2ac33ba61d8f69c9977ceb06d66ab2d99814c1d0214fe51b72f0e3d6b7",
+    "workflows/vae_static/cycles/cycle_00/cycle_result.json": "74b3f925a13a8a60c81da41ddeb08feff020ea16fe952536d3ff33d1e2bbbc18",
+    "workflows/vae_static/cycles/cycle_00/predictions.csv": "9234d30c9c972bf9b1eb7940335dea977fbde32a092892ecbb679f969547839d",
+    "workflows/vae_static/models/cycle_00.pt": "cc4dc289c582e44c8b82d61efd9b01d149085b29d9bbf8979d3cdbed1519ec47",
+    "workflows/vae_static/run_manifest.json": "c76415067118ef531d997479a0da943e3ca0f975f028273588a78f273facd378"
+  },
+  "donor_source_contract_fingerprint": "5c00be697edc6738f92de35b54606d6fcba1fdb5c1ba125bd94cf677c5d5db90",
+  "donor_study_id": "metropt_controlled_v7",
+  "schema_version": "1.0",
+  "scientific_source_sha256": {
+    "dataloaders/__init__.py": "cf1e8e4039af7a73012f1f49806851048d2aa63f53f6278727a0b6e5fd8ca4b9",
+    "dataloaders/metropt.py": "1d8aa34ad1a6b29bf5e5a9adde3d8203115c0dd91060c93a2a042740b640a427",
+    "dataloaders/preprocessing.py": "970a56eb0eb3358b90bd4ae4679a32c3728e7cf058d7181ed6723c3762e74bcb",
+    "dataloaders/sequences.py": "9de5c5ee6ce6be317f3acf4f2c758dfeba8917dae6ebfd54c3cc264f2e1ca49d",
+    "evaluation/__init__.py": "d04b0369deadf4bdc127c9f2bf7f43a606bb4bf7fec7503ec3bcfc2c50264620",
+    "evaluation/calibration.py": "494f02c0988d4de6d5a36cbdf7bc553a25264134da7e748fec3fc2f2c0999ca2",
+    "evaluation/event.py": "f5a2c2b53e25c0b807071ce04f1991d95f6db4945d40df94c05c894371414d86",
+    "evaluation/islands.py": "779c75198df3199c5f8a311befbfbef2d4ddc920d889190b796572dde33feb50",
+    "evaluation/risk.py": "98ca95954ba1ccf474aef52a68d793838bb93683d3ad3d38ff399784540e2dfb",
+    "models/__init__.py": "9bc2bc916b1113af98276fb41a46a8a35cda774d301ad36deda670abea254b70",
+    "models/iforest.py": "8a036e92a3cd1248655fcac3fcdd566ae7827c6bfb289ae831049735039aacfd",
+    "models/recurrent.py": "02cd89e0d1e0e8d1869f9a6946fae5bb3c0f4f7d2747289c31b48cd6d3ad502e",
+    "runner::_cycle_masks": "71204e2387c9aa4478c36b823ab70f58cb4c06d611f1826f8f02498f11c3498b",
+    "runner::_fit_calibrator": "85dca8c1f9df76a4d63c3f1b5cb58640cac9548882557c65a2efe57a77dd55bb",
+    "runner::_local_segments": "958ead993641580ff2f29ee7e44ed1b12069fdf250c8d2e205f0e94f18d77ea6",
+    "runner::_score_cycle": "17a233a2cefa6c955bf4c63524e266a00aac2882e04d4534324d107859508b17",
+    "runner::_split_local_segments": "c4ec361756035985764d78ecb513a7e133bc2c9efc83de1c15e7944701a6bab9",
+    "training/__init__.py": "65b84803b5614393afab259edfca1fda49c8bdff700ecb09d532ee90896f62b9",
+    "training/trainer.py": "a3f0046a77cc10ac34c89fae55b177545e91930823340fd379e60e4973f2d968"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "completed_workflows": [
+    "iforest_per_maintenance",
+    "iforest_static",
+    "nianetvae_per_maintenance",
+    "sae_static",
+    "vae_static"
+  ],
+  "errors": [],
+  "expected_workflows": [
+    "iforest_static",
+    "iforest_per_maintenance",
+    "sae_static",
+    "vae_static",
+    "nianetvae_per_maintenance"
+  ],
+  "schema_version": "1.0",
+  "study_id": "metropt_controlled_v7",
+  "valid": true,
+  "validated_at": "2026-09-14T10:13:04.520129+00:00"
+}

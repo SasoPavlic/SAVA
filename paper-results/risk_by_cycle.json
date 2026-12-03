@@ -1,0 +1,189 @@
+{
+  "source_sha256": "b316dfb3394fa4069ab67b1de6a66edb804abf56673e5606d5ba58cf231a5a1d",
+  "cycles": [
+    {
+      "cycle_id": 0,
+      "normal_count": 289759,
+      "normal_sum": 146745.47437517386,
+      "pre_failure_count": 726,
+      "pre_failure_sum": 78.00412654745489,
+      "normal_mean": 0.5064397460481774,
+      "pre_failure_mean": 0.107443700478588,
+      "lift": 0.2121549529178678
+    },
+    {
+      "cycle_id": 1,
+      "normal_count": 28368,
+      "normal_sum": 9073.860868012762,
+      "pre_failure_count": 597,
+      "pre_failure_sum": 597.0,
+      "normal_mean": 0.3198625517488988,
+      "pre_failure_mean": 1.0,
+      "lift": 3.126342844863654
+    },
+    {
+      "cycle_id": 2,
+      "normal_count": 54761,
+      "normal_sum": 12532.165358622135,
+      "pre_failure_count": 192,
+      "pre_failure_sum": 192.0,
+      "normal_mean": 0.22885201801687577,
+      "pre_failure_mean": 1.0,
+      "lift": 4.369635927467588
+    },
+    {
+      "cycle_id": 3,
+      "normal_count": 1980,
+      "normal_sum": 506.11379719290176,
+      "pre_failure_count": 726,
+      "pre_failure_sum": 162.5020632737268,
+      "normal_mean": 0.2556130288853039,
+      "pre_failure_mean": 0.2238320430767587,
+      "lift": 0.8756675825675315
+    },
+    {
+      "cycle_id": 4,
+      "normal_count": 83137,
+      "normal_sum": 13697.888598108402,
+      "pre_failure_count": 726,
+      "pre_failure_sum": 202.60385144429165,
+      "normal_mean": 0.16476284443879863,
+      "pre_failure_mean": 0.27906866590122814,
+      "lift": 1.6937596995959157
+    },
+    {
+      "cycle_id": 5,
+      "normal_count": 22817,
+      "normal_sum": 4737.066892946949,
+      "pre_failure_count": 727,
+      "pre_failure_sum": 439.95803727810824,
+      "normal_mean": 0.20761129390134328,
+      "pre_failure_mean": 0.6051692397222946,
+      "lift": 2.9149148312223834
+    },
+    {
+      "cycle_id": 6,
+      "normal_count": 3765,
+      "normal_sum": 1422.1229026216326,
+      "pre_failure_count": 727,
+      "pre_failure_sum": 343.5690115071951,
+      "normal_mean": 0.3777218864864894,
+      "pre_failure_mean": 0.4725846100511625,
+      "lift": 1.2511443656259145
+    },
+    {
+      "cycle_id": 7,
+      "normal_count": 0,
+      "normal_sum": 0.0,
+      "pre_failure_count": 225,
+      "pre_failure_sum": 44.605354367120704,
+      "normal_mean": null,
+      "pre_failure_mean": 0.19824601940942535,
+      "lift": null
+    },
+    {
+      "cycle_id": 8,
+      "normal_count": 15727,
+      "normal_sum": 8375.448974619807,
+      "pre_failure_count": 727,
+      "pre_failure_sum": 423.0440165061883,
+      "normal_mean": 0.5325522333960582,
+      "pre_failure_mean": 0.5819037365972329,
+      "lift": 1.0926697891894337
+    },
+    {
+      "cycle_id": 9,
+      "normal_count": 34355,
+      "normal_sum": 18063.44904075016,
+      "pre_failure_count": 727,
+      "pre_failure_sum": 475.29711141678547,
+      "normal_mean": 0.5257880669698781,
+      "pre_failure_mean": 0.6537786952087833,
+      "lift": 1.2434262705437886
+    },
+    {
+      "cycle_id": 10,
+      "normal_count": 14040,
+      "normal_sum": 2451.6103060014902,
+      "pre_failure_count": 727,
+      "pre_failure_sum": 424.17606602476036,
+      "normal_mean": 0.1746161186610748,
+      "pre_failure_mean": 0.583460888617277,
+      "lift": 3.3413919235586658
+    },
+    {
+      "cycle_id": 11,
+      "normal_count": 6237,
+      "normal_sum": 1392.0765598559597,
+      "pre_failure_count": 726,
+      "pre_failure_sum": 342.7331499312224,
+      "normal_mean": 0.22319649829340382,
+      "pre_failure_mean": 0.4720842285554027,
+      "lift": 2.1151058917368073
+    },
+    {
+      "cycle_id": 12,
+      "normal_count": 12376,
+      "normal_sum": 2302.595123346158,
+      "pre_failure_count": 726,
+      "pre_failure_sum": 182.37276478679638,
+      "normal_mean": 0.1860532581889268,
+      "pre_failure_mean": 0.25120215535371404,
+      "lift": 1.3501626243956026
+    },
+    {
+      "cycle_id": 13,
+      "normal_count": 209780,
+      "normal_sum": 58512.56323858903,
+      "pre_failure_count": 583,
+      "pre_failure_sum": 180.70508138516658,
+      "normal_mean": 0.2789234590456146,
+      "pre_failure_mean": 0.309957257950543,
+      "lift": 1.1112627780076871
+    },
+    {
+      "cycle_id": 14,
+      "normal_count": 36979,
+      "normal_sum": 13145.039877328114,
+      "pre_failure_count": 726,
+      "pre_failure_sum": 726.0,
+      "normal_mean": 0.35547310304032326,
+      "pre_failure_mean": 1.0,
+      "lift": 2.8131523635603015
+    },
+    {
+      "cycle_id": 15,
+      "normal_count": 6534,
+      "normal_sum": 3279.6622709700687,
+      "pre_failure_count": 0,
+      "pre_failure_sum": 0.0,
+      "normal_mean": 0.5019379049540968,
+      "pre_failure_mean": null,
+      "lift": null
+    },
+    {
+      "cycle_id": 16,
+      "normal_count": 315864,
+      "normal_sum": 68658.84950920942,
+      "pre_failure_count": 0,
+      "pre_failure_sum": 0.0,
+      "normal_mean": 0.21736839117217988,
+      "pre_failure_mean": null,
+      "lift": null
+    }
+  ],
+  "study_id": "metropt_controlled_v7",
+  "workflow_id": "nianetvae_per_maintenance",
+  "source_relative_path": "workflows/nianetvae_per_maintenance/predictions.csv",
+  "exported_at_utc": "2026-10-04T19:22:34.934374+00:00",
+  "risk_field": "maintenance_risk",
+  "pooled": {
+    "normal_count": 1136479,
+    "normal_sum": 364895.9876933488,
+    "pre_failure_count": 9588,
+    "pre_failure_sum": 4814.570634468817,
+    "normal_mean": 0.32107587354746436,
+    "pre_failure_mean": 0.5021454562441403,
+    "lift": 1.5639463990118478
+  }
+}

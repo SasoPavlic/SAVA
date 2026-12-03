@@ -1,0 +1,43 @@
+{
+  "data_contract_sha256": "ea89b97efbb7775bb4c4db7a0df0c03726553eb4e8e97a02da74cd8cd9e24739",
+  "fixed_adapted_run": {
+    "cuda_available": true,
+    "image_digest": "sha256:c56198fc473e9683c8c459d472be68aa02d599b01f5a5833cd2f09dd41ef5b17",
+    "image_path": "/d/hpc/home/sasop/images/nianet-cbc00ef.sif",
+    "sif_sha256": "e1fa7a400e0d8275b2fe2671b51dfcf7a87a996fe2fd4afeb46d73008955f22f",
+    "slurm_job_id": "21484361",
+    "source_commit": "cbc00efcc2b8e76558ab308a04cb5805b8653a75",
+    "source_contract_fingerprint": "a5a451de30aa0e6bebb0e08b196b76a5fe7be7bcf209fd348cd91b59e2e13c9f",
+    "study_config_fingerprint": "df46283e29e65bf59aa4d7ffa20b89bd57788bd195bc5f36226797f9c4520ae8",
+    "torch": "2.9.1+cu126"
+  },
+  "full_study_path": "/home/sasop/workspaces/NiaNetVAE/artifacts/metropt_controlled_v8",
+  "handoff_generator_sha256": "8d66136ebd2434a2856b344f69f5b441ce2c51683606347789ffa879928a07b9",
+  "prepared_data_sha256": "6d647ba795884153d98cb520e84796020d6536db0deeaaea2ac7c77167cf17bf",
+  "raw_data_sha256": "db30ccb4ea402e3c8bf2c99db06e288d4f2a772f6928f9dbe26a920d69793e24",
+  "selected_static_hpc_transfer_hashes": {
+    "accounting.psv": "e8a1cb371ad132c81492b116e49137a5883c4d2541e18a0230dff64250cae95a",
+    "remote-files.sha256": "39557581f047dc597c0cefdde8722549f4bd93e1dcb422fa3aa40deaa01381f5",
+    "selected-static-artifacts.tar.gz": "d3db8af940acc599284b993d69c9c307968d814203fc74d965576adbcb441604",
+    "slurm.err": "634c18e661d8b30d782b8bc3d5d94fd31347c9ab9f28bdaae79ab7fc55722204",
+    "slurm.out": "a54909a321bf444eea9d1980397db7f062b55c71965a692860a8c82d8e231b1b"
+  },
+  "selected_static_hpc_transfer_path": "/home/sasop/workspaces/NiaNetVAE/artifacts/vae_controls_v8_diagnostics/selected-static-21667474",
+  "selected_static_run": {
+    "cuda_available": true,
+    "image_digest": "sha256:c56198fc473e9683c8c459d472be68aa02d599b01f5a5833cd2f09dd41ef5b17",
+    "image_path": "/d/hpc/home/sasop/images/nianet-cbc00ef.sif",
+    "sif_sha256": "e1fa7a400e0d8275b2fe2671b51dfcf7a87a996fe2fd4afeb46d73008955f22f",
+    "slurm_job_id": "21667474",
+    "source_commit": "cbc00efcc2b8e76558ab308a04cb5805b8653a75",
+    "source_contract_fingerprint": "a5a451de30aa0e6bebb0e08b196b76a5fe7be7bcf209fd348cd91b59e2e13c9f",
+    "study_config_fingerprint": "df46283e29e65bf59aa4d7ffa20b89bd57788bd195bc5f36226797f9c4520ae8",
+    "torch": "2.9.1+cu126"
+  },
+  "source_config_file_sha256": "bccda315ea3c3dc8a058da548b412b47a56f0ba1726f81f1dab4b9b9f49d3f74",
+  "study_accepted": true,
+  "study_id": "metropt_controlled_v8",
+  "validated_at": "2026-11-18T12:02:56.680680+00:00",
+  "validation_location": "Research VM, on SHA-256 verified HPC outputs, using unchanged v8 package source",
+  "validation_report_sha256": "0cbecf8139e51e9017e0a812cef5dfc75d8dd730028cce7cdf6955132e6e10d5"
+}

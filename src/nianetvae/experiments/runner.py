@@ -1,4 +1,4 @@
-"""Run the five controlled MetroPT workflows through one shared core."""
+"""Run controlled MetroPT workflows through one shared core."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ from ..artifacts import (
     sha256_file,
     utc_now,
 )
-from ..config import StudyConfig
+from ..config import CONTROL_WORKFLOWS, StudyConfig
 from ..contracts import (
     ArchitectureSpec,
     WorkflowSpec,
@@ -162,6 +162,12 @@ class WorkflowRunner:
                     ),
                 }
             )
+            if cycle_id == 0 and workflow_id in CONTROL_WORKFLOWS:
+                from .controls import control_record, verify_initial_inference
+
+                verify_initial_inference(
+                    self.store, control_record(self.config, self.store, workflow_id), predictions
+                )
             prediction_path = atomic_write_csv(cycle_dir / "predictions.csv", predictions)
             calibration_payload = {
                 "method": calibrator.method,
@@ -195,6 +201,16 @@ class WorkflowRunner:
                 "evaluation_status": ("scored" if len(predictions) else "no_evaluation_anchors"),
                 "fit_result": _json_safe_fit_result(fit_result),
                 "training_policy": policy,
+                **(
+                    {
+                        "parent_checkpoint": predecessor["checkpoint"] if predecessor else None,
+                        "parent_checkpoint_sha256": (
+                            predecessor["checkpoint_sha256"] if predecessor else None
+                        ),
+                    }
+                    if workflow_id in CONTROL_WORKFLOWS
+                    else {}
+                ),
             }
             atomic_write_json(result_path, result)
             return result
@@ -319,6 +335,23 @@ class WorkflowRunner:
         cycle: CyclePlan,
         predecessor: dict[str, Any] | None,
     ) -> tuple[Runtime, str, int, FitResult | None, dict[str, Any]]:
+        if cycle.cycle_id == 0 and workflow.workflow_id in CONTROL_WORKFLOWS:
+            from .controls import control_record
+
+            record = control_record(self.config, self.store, workflow.workflow_id)
+            checkpoint = self.store.root / record["checkpoint"]
+            runtime = self._load_runtime(workflow, architecture, checkpoint)
+            return (
+                runtime,
+                "imported_initial",
+                0,
+                None,
+                {
+                    "mode": "frozen_donor_initial_checkpoint",
+                    "donor_workflow_id": record["donor_workflow_id"],
+                    "checkpoint_sha256": record["checkpoint_sha256"],
+                },
+            )
         if cycle.cycle_id == 0:
             runtime, fit = self._train_initial(workflow, architecture)
             return (
@@ -357,6 +390,8 @@ class WorkflowRunner:
                 },
             )
 
+        if workflow.workflow_id in CONTROL_WORKFLOWS:
+            self._validate_cycle_result(predecessor, workflow.workflow_id, architecture)
         local_segments = self._local_segments(cycle)
         if workflow.model_kind == "iforest":
             runtime = IsolationForestRuntime(seed=self.config.training.seed)
@@ -628,6 +663,11 @@ class WorkflowRunner:
         model_status: str,
         predecessor: dict[str, Any] | None,
     ) -> Path:
+        if model_status == "imported_initial":
+            from .controls import control_record
+
+            record = control_record(self.config, self.store, workflow.workflow_id)
+            return self.store.root / record["checkpoint"]
         if model_status.startswith("reused") or model_status.startswith("alias"):
             assert predecessor is not None
             return self.store.root / str(predecessor["checkpoint"])
@@ -651,6 +691,11 @@ class WorkflowRunner:
         return RecurrentRuntime.load(checkpoint, architecture, self.config.training)
 
     def _architecture(self, workflow: WorkflowSpec) -> ArchitectureSpec:
+        if workflow.workflow_id in CONTROL_WORKFLOWS:
+            from .controls import control_record
+
+            record = control_record(self.config, self.store, workflow.workflow_id)
+            return ArchitectureSpec.from_dict(record["architecture"])
         input_dim = len(self.prepared.feature_names)
         sequence_length = self.config.data.sequence_length
         if workflow.model_kind == "iforest":

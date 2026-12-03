@@ -1,0 +1,9 @@
+# Preserve the accepted v7 dependency environment; install only the scoped source extension.
+FROM spartan300/nianet@sha256:40e2c9375c8157d83f4312d6df2c7cc481605d6b18ef67dbdb5fb8ecc8d47aa8
+ARG SOURCE_COMMIT
+LABEL org.opencontainers.image.revision=${SOURCE_COMMIT}
+WORKDIR /app
+COPY pyproject.toml README.md LICENSE /app/
+COPY src /app/src
+COPY configs /app/configs
+RUN python -m pip install --no-deps --no-cache-dir /app

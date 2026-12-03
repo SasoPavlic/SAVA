@@ -2,15 +2,17 @@
 
 ## Scope
 
-This is the active MetroPT-only controlled-study monorepo. It owns shared data preparation, five workflow implementations, fresh NiaNetVAE search and training, evaluation, cross-workflow comparison, and schema-1.0 study artifacts.
+This is the active MetroPT-only controlled-study monorepo. It owns shared data preparation, the workflow and VAE architecture comparisons, fresh NiaNetVAE search and training, evaluation, cross-workflow comparison, and schema-1.0 study artifacts.
 
 The only supported dataset is MetroPT. Do not restore legacy Yahoo, KPI, MSL, SMAP, SMD, UCR, SWAT, WADI, or NAB loaders or configuration paths.
+
+Keep the software notice in `LICENSE`, README and package metadata consistent for future releases. Changes to licensing terms require express authorization from the rights holders.
 
 ## Entry points
 
 - `main.py`: checkout-friendly wrapper around `nianetvae.cli`.
 - `src/nianetvae/cli.py`: authoritative command-line interface.
-- `configs/metropt_study_v4.yaml`: current production study configuration.
+- `configs/metropt_study_v7.yaml` and `configs/metropt_study_v8.yaml`: settings for the comparisons in the paper.
 - `configs/metropt_study.yaml`, `configs/metropt_study_v3.yaml`: superseded
   study identities, retained for provenance.
 - `src/nianetvae/dataloaders/`: shared MetroPT preparation, preprocessing, and sequence construction.
@@ -19,23 +21,9 @@ The only supported dataset is MetroPT. Do not restore legacy Yahoo, KPI, MSL, SM
 - `src/nianetvae/artifacts.py`: schema-1.0 artifact and validation contract.
 - `slurm_scripts/`: production HPC orchestration.
 
-## Current evidence
+## Paper evidence
 
-`metropt_controlled_v4` is the accepted study: schema 1.0, all five workflows
-completed, `validate-study` reports `valid: true`. It was produced by commit
-`5bf4272` from image `spartan300/nianet:5bf4272`
-(`sha256:47aaf1756ce68092f386c5181a5b86a061779fde59a2b47a9dcf3f033c61c43e`), with
-the architecture search migrated from `metropt_controlled_v2` under
-search-runtime fingerprint
-`0ce1ade8e02cb31e18bffc7aeac9a0dd64b7851c751c03de75b770817ed69f5c`.
-
-Earlier study identities are superseded: `v1` was abandoned before any workflow
-completed, `v2` holds the original multi-day NSGA-III search, and `v3` aborted
-at NiaNetVAE cycle 10. Do not present them as evidence.
-
-## Controlled workflows
-
-The exact workflow set is `iforest_static`, `iforest_per_maintenance`, `sae_static`, `vae_static`, and `nianetvae_per_maintenance`. All workflows must use the shared preparation, preprocessing, calibration, risk, and evaluation core.
+Use the [study guide](docs/STATUS.md) for the configurations, accepted results, validation and execution records. Keep the exported result files and stored workflow identifiers intact. Cite the software release for the study as a whole.
 
 ## HPC execution
 
@@ -113,19 +101,7 @@ change therefore makes an existing study unresumable and requires a new
 
 ### Submission
 
-```bash
-CONFIG_PATH=configs/metropt_study_v4.yaml \
-IMAGE_PATH=/d/hpc/home/sasop/images/nianet-<short-sha>.sif \
-DONOR_STUDY_ROOT=artifacts/metropt_controlled_v2 \
-DONOR_SEARCH_RUNTIME_FINGERPRINT=<verified fingerprint> \
-bash slurm_scripts/submit_migrated_study.sh
-```
-
-`submit_study.sh` runs a fresh search instead of migrating one.
-`submit_migrated_study.sh` submits 31 dependent jobs: prepare, search migration,
-four baseline workflows, 22 sequential NiaNetVAE cycles, finalize, compare, and
-`validate-study`. Monitor with `squeue --me`; a failed cycle cancels every
-dependent job via `afterok`.
+Follow the workflow-specific inputs and scheduling instructions in the [study guide](docs/STATUS.md). Submit jobs only with author approval.
 
 ## Research knowledge base
 

@@ -342,6 +342,22 @@ class StudyArtifactStore:
             manifest["updated_at"] = utc_now()
 
         self.update_study_manifest(update)
+        job_id = os.environ.get("NIANET_SLURM_JOB_ID")
+        if job_id and job_id.isdigit():
+            execution = {
+                key.lower(): os.environ.get(f"NIANET_{key}")
+                for key in ("SOURCE_COMMIT", "IMAGE_PATH", "IMAGE_DIGEST", "SIF_SHA256")
+            }
+            execution.update(
+                {
+                    "slurm_job_id": job_id,
+                    "source_contract_fingerprint": source_contract_fingerprint(),
+                    "study_config_fingerprint": config.fingerprint(),
+                    "torch": torch.__version__,
+                    "cuda_available": torch.cuda.is_available(),
+                }
+            )
+            atomic_write_json(self.shared_dir / f"execution_{job_id}.json", execution)
 
     def save_prepared_cache(self, prepared: PreparedMetroPTData) -> Path:
         self.shared_dir.mkdir(parents=True, exist_ok=True)
@@ -748,6 +764,16 @@ class StudyArtifactStore:
                     or sha256_file(output) != expected_hash
                 ):
                     errors.append(f"comparison output hash mismatch: {label}")
+        control_checks = None
+        from .config import CONTROL_WORKFLOWS
+
+        if set(expected) & set(CONTROL_WORKFLOWS):
+            try:
+                from .experiments.control_validation import validate_controls
+
+                control_checks = validate_controls(self, expected)
+            except (ValueError, KeyError, OSError, AssertionError) as error:
+                errors.append(f"control scientific validation failed: {error}")
         report = {
             "schema_version": ARTIFACT_SCHEMA_VERSION,
             "validated_at": utc_now(),
@@ -756,6 +782,17 @@ class StudyArtifactStore:
             "errors": errors,
             "expected_workflows": list(expected),
             "completed_workflows": sorted(workflow_manifests),
+            **(
+                {
+                    "control_checks": control_checks,
+                    "validated_run_manifest_sha256": {
+                        workflow: sha256_file(self.workflow_manifest_path(workflow))
+                        for workflow in expected
+                    },
+                }
+                if control_checks is not None
+                else {}
+            ),
         }
         atomic_write_json(self.root / "validation_report.json", report)
         if errors:

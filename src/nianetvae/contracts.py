@@ -80,6 +80,10 @@ class WorkflowSpec:
             ),
             "sae_static": cls("sae_static", "recurrent_sae", "static", "handcrafted"),
             "vae_static": cls("vae_static", "recurrent_vae", "static", "handcrafted"),
+            "vae_per_maintenance": cls(
+                "vae_per_maintenance", "recurrent_vae", "per_maintenance", "handcrafted"
+            ),
+            "nianetvae_static": cls("nianetvae_static", "recurrent_vae", "static", "nsga3"),
             "nianetvae_per_maintenance": cls(
                 "nianetvae_per_maintenance", "recurrent_vae", "per_maintenance", "nsga3"
             ),

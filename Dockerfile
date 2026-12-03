@@ -5,7 +5,7 @@ LABEL org.opencontainers.image.description="Controlled shared-core MetroPT workf
 
 WORKDIR /app
 
-COPY pyproject.toml README.md /app/
+COPY pyproject.toml README.md LICENSE /app/
 COPY src /app/src
 COPY configs /app/configs
 COPY main.py /app/main.py

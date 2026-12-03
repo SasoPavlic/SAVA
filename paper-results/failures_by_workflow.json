@@ -1,0 +1,1001 @@
+{
+  "study_id": "metropt_controlled_v7",
+  "horizon_minutes": 120,
+  "events": [
+    {
+      "end": "2020-04-12T23:30:00",
+      "event_id": "#1",
+      "severity": "high",
+      "start": "2020-04-12T11:50:00"
+    },
+    {
+      "end": "2020-04-19T01:30:00",
+      "event_id": "#2+#3",
+      "severity": "high",
+      "start": "2020-04-18T00:00:00"
+    },
+    {
+      "end": "2020-04-29T04:00:00",
+      "event_id": "#4",
+      "severity": "high",
+      "start": "2020-04-29T03:20:00"
+    },
+    {
+      "end": "2020-04-29T22:20:00",
+      "event_id": "#5",
+      "severity": "high",
+      "start": "2020-04-29T22:00:00"
+    },
+    {
+      "end": "2020-05-13T23:59:00",
+      "event_id": "#6",
+      "severity": "high",
+      "start": "2020-05-13T14:00:00"
+    },
+    {
+      "end": "2020-05-18T05:30:00",
+      "event_id": "#7",
+      "severity": "high",
+      "start": "2020-05-18T05:00:00"
+    },
+    {
+      "end": "2020-05-19T11:00:00",
+      "event_id": "#8",
+      "severity": "high",
+      "start": "2020-05-19T10:10:00"
+    },
+    {
+      "end": "2020-05-20T20:00:00",
+      "event_id": "#9+#10",
+      "severity": "high",
+      "start": "2020-05-19T22:10:00"
+    },
+    {
+      "end": "2020-05-23T10:10:00",
+      "event_id": "#11",
+      "severity": "high",
+      "start": "2020-05-23T09:50:00"
+    },
+    {
+      "end": "2020-05-30T06:00:00",
+      "event_id": "#12+#13",
+      "severity": "high",
+      "start": "2020-05-29T23:30:00"
+    },
+    {
+      "end": "2020-06-01T15:40:00",
+      "event_id": "#14",
+      "severity": "high",
+      "start": "2020-06-01T15:00:00"
+    },
+    {
+      "end": "2020-06-03T11:00:00",
+      "event_id": "#15",
+      "severity": "high",
+      "start": "2020-06-03T10:00:00"
+    },
+    {
+      "end": "2020-06-07T14:30:00",
+      "event_id": "#16+#17+#18",
+      "severity": "high",
+      "start": "2020-06-05T10:00:00"
+    },
+    {
+      "end": "2020-07-08T19:00:00",
+      "event_id": "#19",
+      "severity": "high",
+      "start": "2020-07-08T17:30:00"
+    },
+    {
+      "end": "2020-07-15T19:00:00",
+      "event_id": "#20",
+      "severity": "medium",
+      "start": "2020-07-15T14:30:00"
+    },
+    {
+      "end": "2020-07-17T05:30:00",
+      "event_id": "#21",
+      "severity": "high",
+      "start": "2020-07-17T04:30:00"
+    }
+  ],
+  "source_artifacts": {
+    "iforest_static": {
+      "predictions": {
+        "relative_path": "workflows/iforest_static/predictions.csv",
+        "sha256": "dd1c41ff080a085b5b7ff205a1f7b6391d23a46bb80b96f8b5fd41bd5007179f"
+      },
+      "alarm_islands": {
+        "relative_path": "workflows/iforest_static/alarm_islands.csv",
+        "sha256": "afb1f3e6aece146937ea0e28b21d1a9105043b5ed2ce8113e25d131f3a5462ca"
+      }
+    },
+    "iforest_per_maintenance": {
+      "predictions": {
+        "relative_path": "workflows/iforest_per_maintenance/predictions.csv",
+        "sha256": "67cad6ba0fe8101e4f084e6acb52656f6f3d3ab1c9e3bbc5f739907ba612a30a"
+      },
+      "alarm_islands": {
+        "relative_path": "workflows/iforest_per_maintenance/alarm_islands.csv",
+        "sha256": "93a896ea68c59b6c957e878dd1c60d618f155cb110cd81514dbb60daa6103f44"
+      }
+    },
+    "sae_static": {
+      "predictions": {
+        "relative_path": "workflows/sae_static/predictions.csv",
+        "sha256": "3cbada0bf9ec9051d521f11e348f6045726117e945705b0811a159283a2307c8"
+      },
+      "alarm_islands": {
+        "relative_path": "workflows/sae_static/alarm_islands.csv",
+        "sha256": "82d91c7dfbcff0dcc85c89882f1b805722d2f12c5c4f4e5aa26bbdac70f97cc7"
+      }
+    },
+    "vae_static": {
+      "predictions": {
+        "relative_path": "workflows/vae_static/predictions.csv",
+        "sha256": "e7cc94b327b7cb32fd0869cc61f8f830be5a1376efc5bd23e5b9955db34bf621"
+      },
+      "alarm_islands": {
+        "relative_path": "workflows/vae_static/alarm_islands.csv",
+        "sha256": "408c008f1fcc314312a51cdf40bd9acc979a27b285b58a99aaf7b1b8b6ebb7b8"
+      }
+    },
+    "nianetvae_per_maintenance": {
+      "predictions": {
+        "relative_path": "workflows/nianetvae_per_maintenance/predictions.csv",
+        "sha256": "b316dfb3394fa4069ab67b1de6a66edb804abf56673e5606d5ba58cf231a5a1d"
+      },
+      "alarm_islands": {
+        "relative_path": "workflows/nianetvae_per_maintenance/alarm_islands.csv",
+        "sha256": "3ad51030f16b258f32c76d5c0bb883d2c173647a64a6a110c1cf3448aa7af6a2"
+      }
+    }
+  },
+  "workflows": {
+    "iforest_static": {
+      "source_sha256": "dd1c41ff080a085b5b7ff205a1f7b6391d23a46bb80b96f8b5fd41bd5007179f",
+      "index_sha256": "c1f71921458debd56e2bfe6a6840cdef6951c5e3804af9b1a45005a222e375a0",
+      "prediction_count": 1146067,
+      "alarm_count": 137858,
+      "windows": [
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 71,
+          "max_risk": 0.1127922971114167,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 597,
+          "alarm_observations": 0,
+          "high_score_observations": 0,
+          "max_risk": 0.0,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 192,
+          "alarm_observations": 161,
+          "high_score_observations": 33,
+          "max_risk": 0.868421052631579,
+          "first_alarm": "2020-04-29T02:48:49",
+          "matched_episode_id": 138,
+          "warning_minutes": 31.183333333333334,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 101,
+          "max_risk": 0.1389270976616231,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 1,
+          "high_score_observations": 146,
+          "max_risk": 0.2008253094910591,
+          "first_alarm": "2020-05-13T13:59:56",
+          "matched_episode_id": 149,
+          "warning_minutes": 0.06666666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 63,
+          "high_score_observations": 146,
+          "max_risk": 0.2119487908961593,
+          "first_alarm": "2020-05-18T03:00:00",
+          "matched_episode_id": 158,
+          "warning_minutes": 120.0,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 533,
+          "high_score_observations": 159,
+          "max_risk": 0.238244514106583,
+          "first_alarm": "2020-05-19T08:10:02",
+          "matched_episode_id": 175,
+          "warning_minutes": 119.96666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 225,
+          "alarm_observations": 124,
+          "high_score_observations": 47,
+          "max_risk": 0.5,
+          "first_alarm": "2020-05-19T21:35:52",
+          "matched_episode_id": 181,
+          "warning_minutes": 34.13333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 22,
+          "high_score_observations": 167,
+          "max_risk": 0.2297111416781293,
+          "first_alarm": "2020-05-23T09:46:29",
+          "matched_episode_id": 273,
+          "warning_minutes": 3.5166666666666666,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 19,
+          "high_score_observations": 164,
+          "max_risk": 0.2255845942228335,
+          "first_alarm": "2020-05-29T23:26:59",
+          "matched_episode_id": 303,
+          "warning_minutes": 3.0166666666666666,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 152,
+          "high_score_observations": 185,
+          "max_risk": 0.2544704264099037,
+          "first_alarm": "2020-06-01T13:00:03",
+          "matched_episode_id": 308,
+          "warning_minutes": 119.95,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 82,
+          "max_risk": 0.1471801925722145,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 145,
+          "max_risk": 0.1994497936726272,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 583,
+          "alarm_observations": 301,
+          "high_score_observations": 117,
+          "max_risk": 0.6521739130434783,
+          "first_alarm": "2020-07-08T15:55:13",
+          "matched_episode_id": 397,
+          "warning_minutes": 94.78333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 726,
+          "high_score_observations": 535,
+          "max_risk": 0.7372764786795049,
+          "first_alarm": "2020-07-15T12:30:05",
+          "matched_episode_id": 494,
+          "warning_minutes": 119.91666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 0,
+          "alarm_observations": 0,
+          "high_score_observations": 0,
+          "max_risk": null,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "no_observations"
+        }
+      ],
+      "threshold": 0.2
+    },
+    "iforest_per_maintenance": {
+      "source_sha256": "67cad6ba0fe8101e4f084e6acb52656f6f3d3ab1c9e3bbc5f739907ba612a30a",
+      "index_sha256": "c1f71921458debd56e2bfe6a6840cdef6951c5e3804af9b1a45005a222e375a0",
+      "prediction_count": 1146067,
+      "alarm_count": 188970,
+      "windows": [
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 71,
+          "max_risk": 0.1127922971114167,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 597,
+          "alarm_observations": 0,
+          "high_score_observations": 0,
+          "max_risk": 0.0,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 192,
+          "alarm_observations": 180,
+          "high_score_observations": 33,
+          "max_risk": 0.8888888888888888,
+          "first_alarm": "2020-04-29T02:48:49",
+          "matched_episode_id": 140,
+          "warning_minutes": 31.183333333333334,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 102,
+          "max_risk": 0.140302613480055,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 9,
+          "high_score_observations": 139,
+          "max_risk": 0.1911966987620357,
+          "first_alarm": "2020-05-13T13:58:37",
+          "matched_episode_id": 151,
+          "warning_minutes": 1.3833333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 179,
+          "high_score_observations": 148,
+          "max_risk": 0.216833095577746,
+          "first_alarm": "2020-05-18T03:00:00",
+          "matched_episode_id": 161,
+          "warning_minutes": 120.0,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 727,
+          "high_score_observations": 163,
+          "max_risk": 0.253125,
+          "first_alarm": "2020-05-19T08:10:02",
+          "matched_episode_id": 172,
+          "warning_minutes": 119.96666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 225,
+          "alarm_observations": 148,
+          "high_score_observations": 46,
+          "max_risk": 0.5,
+          "first_alarm": "2020-05-19T21:35:52",
+          "matched_episode_id": 173,
+          "warning_minutes": 34.13333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 464,
+          "high_score_observations": 166,
+          "max_risk": 0.2283356258596973,
+          "first_alarm": "2020-05-23T07:50:01",
+          "matched_episode_id": 248,
+          "warning_minutes": 119.98333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 37,
+          "high_score_observations": 167,
+          "max_risk": 0.2297111416781293,
+          "first_alarm": "2020-05-29T23:24:01",
+          "matched_episode_id": 296,
+          "warning_minutes": 5.983333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 446,
+          "high_score_observations": 190,
+          "max_risk": 0.2613480055020633,
+          "first_alarm": "2020-06-01T13:00:03",
+          "matched_episode_id": 305,
+          "warning_minutes": 119.95,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 91,
+          "max_risk": 0.1568088033012379,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 11,
+          "high_score_observations": 141,
+          "max_risk": 0.1939477303988996,
+          "first_alarm": "2020-06-05T09:58:15",
+          "matched_episode_id": 317,
+          "warning_minutes": 1.75,
+          "status": "detected"
+        },
+        {
+          "observations": 583,
+          "alarm_observations": 377,
+          "high_score_observations": 110,
+          "max_risk": 0.6521739130434783,
+          "first_alarm": "2020-07-08T15:55:13",
+          "matched_episode_id": 446,
+          "warning_minutes": 94.78333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 726,
+          "high_score_observations": 541,
+          "max_risk": 0.7455295735900963,
+          "first_alarm": "2020-07-15T12:30:05",
+          "matched_episode_id": 559,
+          "warning_minutes": 119.91666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 0,
+          "alarm_observations": 0,
+          "high_score_observations": 0,
+          "max_risk": null,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "no_observations"
+        }
+      ],
+      "threshold": 0.18
+    },
+    "sae_static": {
+      "source_sha256": "3cbada0bf9ec9051d521f11e348f6045726117e945705b0811a159283a2307c8",
+      "index_sha256": "c1f71921458debd56e2bfe6a6840cdef6951c5e3804af9b1a45005a222e375a0",
+      "prediction_count": 1146067,
+      "alarm_count": 176974,
+      "windows": [
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 173,
+          "max_risk": 0.2778541953232462,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 597,
+          "alarm_observations": 0,
+          "high_score_observations": 0,
+          "max_risk": 0.0,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 192,
+          "alarm_observations": 192,
+          "high_score_observations": 192,
+          "max_risk": 1.0,
+          "first_alarm": "2020-04-29T02:48:19",
+          "matched_episode_id": 64,
+          "warning_minutes": 31.683333333333334,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 256,
+          "max_risk": 0.3521320495185694,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 95,
+          "max_risk": 0.1306740027510316,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 0,
+          "high_score_observations": 233,
+          "max_risk": 0.7565891472868217,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 20,
+          "high_score_observations": 600,
+          "max_risk": 1.0,
+          "first_alarm": "2020-05-19T08:48:02",
+          "matched_episode_id": 82,
+          "warning_minutes": 81.96666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 225,
+          "alarm_observations": 141,
+          "high_score_observations": 165,
+          "max_risk": 1.0,
+          "first_alarm": "2020-05-19T21:32:54",
+          "matched_episode_id": 83,
+          "warning_minutes": 37.1,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 727,
+          "high_score_observations": 727,
+          "max_risk": 1.0,
+          "first_alarm": "2020-05-23T07:50:01",
+          "matched_episode_id": 88,
+          "warning_minutes": 119.98333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 0,
+          "high_score_observations": 483,
+          "max_risk": 0.7936726272352133,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 36,
+          "high_score_observations": 633,
+          "max_risk": 0.9903713892709766,
+          "first_alarm": "2020-06-01T13:24:49",
+          "matched_episode_id": 101,
+          "warning_minutes": 95.18333333333334,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 365,
+          "max_risk": 0.7317744154057771,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 286,
+          "max_risk": 0.6918844566712518,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 583,
+          "alarm_observations": 583,
+          "high_score_observations": 583,
+          "max_risk": 1.0,
+          "first_alarm": "2020-07-08T15:53:44",
+          "matched_episode_id": 147,
+          "warning_minutes": 96.26666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 726,
+          "high_score_observations": 726,
+          "max_risk": 1.0,
+          "first_alarm": "2020-07-15T12:30:05",
+          "matched_episode_id": 162,
+          "warning_minutes": 119.91666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 0,
+          "alarm_observations": 0,
+          "high_score_observations": 0,
+          "max_risk": null,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "no_observations"
+        }
+      ],
+      "threshold": 0.99
+    },
+    "vae_static": {
+      "source_sha256": "e7cc94b327b7cb32fd0869cc61f8f830be5a1376efc5bd23e5b9955db34bf621",
+      "index_sha256": "c1f71921458debd56e2bfe6a6840cdef6951c5e3804af9b1a45005a222e375a0",
+      "prediction_count": 1146067,
+      "alarm_count": 263198,
+      "windows": [
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 173,
+          "max_risk": 0.2434662998624484,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 597,
+          "alarm_observations": 0,
+          "high_score_observations": 0,
+          "max_risk": 0.0,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 192,
+          "alarm_observations": 143,
+          "high_score_observations": 181,
+          "max_risk": 0.9427083333333334,
+          "first_alarm": "2020-04-29T02:56:25",
+          "matched_episode_id": 86,
+          "warning_minutes": 23.583333333333332,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 331,
+          "max_risk": 0.4855570839064649,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 97,
+          "max_risk": 0.1334250343878954,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 727,
+          "high_score_observations": 667,
+          "max_risk": 0.9689349112426036,
+          "first_alarm": "2020-05-18T03:00:00",
+          "matched_episode_id": 98,
+          "warning_minutes": 120.0,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 727,
+          "high_score_observations": 727,
+          "max_risk": 1.0,
+          "first_alarm": "2020-05-19T08:10:02",
+          "matched_episode_id": 102,
+          "warning_minutes": 119.96666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 225,
+          "alarm_observations": 225,
+          "high_score_observations": 214,
+          "max_risk": 1.0,
+          "first_alarm": "2020-05-19T21:32:54",
+          "matched_episode_id": 103,
+          "warning_minutes": 37.1,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 727,
+          "high_score_observations": 727,
+          "max_risk": 1.0,
+          "first_alarm": "2020-05-23T07:50:01",
+          "matched_episode_id": 106,
+          "warning_minutes": 119.98333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 80,
+          "high_score_observations": 489,
+          "max_risk": 0.7936726272352133,
+          "first_alarm": "2020-05-29T22:08:30",
+          "matched_episode_id": 120,
+          "warning_minutes": 81.5,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 188,
+          "high_score_observations": 549,
+          "max_risk": 0.8679504814305364,
+          "first_alarm": "2020-06-01T13:16:34",
+          "matched_episode_id": 124,
+          "warning_minutes": 103.43333333333334,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 285,
+          "max_risk": 0.7180192572214581,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 239,
+          "max_risk": 0.6396148555708391,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 583,
+          "alarm_observations": 583,
+          "high_score_observations": 583,
+          "max_risk": 1.0,
+          "first_alarm": "2020-07-08T15:53:44",
+          "matched_episode_id": 218,
+          "warning_minutes": 96.26666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 726,
+          "high_score_observations": 726,
+          "max_risk": 1.0,
+          "first_alarm": "2020-07-15T12:30:05",
+          "matched_episode_id": 238,
+          "warning_minutes": 119.91666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 0,
+          "alarm_observations": 0,
+          "high_score_observations": 0,
+          "max_risk": null,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "no_observations"
+        }
+      ],
+      "threshold": 0.78
+    },
+    "nianetvae_per_maintenance": {
+      "source_sha256": "b316dfb3394fa4069ab67b1de6a66edb804abf56673e5606d5ba58cf231a5a1d",
+      "index_sha256": "c1f71921458debd56e2bfe6a6840cdef6951c5e3804af9b1a45005a222e375a0",
+      "prediction_count": 1146067,
+      "alarm_count": 214871,
+      "windows": [
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 174,
+          "max_risk": 0.2393397524071527,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 597,
+          "alarm_observations": 597,
+          "high_score_observations": 597,
+          "max_risk": 1.0,
+          "first_alarm": "2020-04-17T22:00:00",
+          "matched_episode_id": 126,
+          "warning_minutes": 120.0,
+          "status": "detected"
+        },
+        {
+          "observations": 192,
+          "alarm_observations": 192,
+          "high_score_observations": 192,
+          "max_risk": 1.0,
+          "first_alarm": "2020-04-29T02:48:19",
+          "matched_episode_id": 134,
+          "warning_minutes": 31.683333333333334,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 225,
+          "max_risk": 0.3094910591471801,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 224,
+          "max_risk": 0.3259972489683631,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 282,
+          "high_score_observations": 397,
+          "max_risk": 0.8051575931232091,
+          "first_alarm": "2020-05-18T03:00:00",
+          "matched_episode_id": 151,
+          "warning_minutes": 120.0,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 258,
+          "high_score_observations": 122,
+          "max_risk": 0.7989949748743719,
+          "first_alarm": "2020-05-19T08:10:02",
+          "matched_episode_id": 155,
+          "warning_minutes": 119.96666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 225,
+          "alarm_observations": 0,
+          "high_score_observations": 29,
+          "max_risk": 0.4634146341463415,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 168,
+          "high_score_observations": 414,
+          "max_risk": 0.6437414030261348,
+          "first_alarm": "2020-05-23T08:22:23",
+          "matched_episode_id": 166,
+          "warning_minutes": 87.61666666666666,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 479,
+          "high_score_observations": 483,
+          "max_risk": 0.7936726272352133,
+          "first_alarm": "2020-05-29T21:49:01",
+          "matched_episode_id": 174,
+          "warning_minutes": 100.98333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 727,
+          "alarm_observations": 266,
+          "high_score_observations": 426,
+          "max_risk": 0.7221458046767538,
+          "first_alarm": "2020-06-01T13:07:28",
+          "matched_episode_id": 177,
+          "warning_minutes": 112.53333333333333,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 61,
+          "high_score_observations": 107,
+          "max_risk": 0.6327372764786795,
+          "first_alarm": "2020-06-03T08:00:06",
+          "matched_episode_id": 180,
+          "warning_minutes": 119.9,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 0,
+          "high_score_observations": 57,
+          "max_risk": 0.3053645116918844,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "missed"
+        },
+        {
+          "observations": 583,
+          "alarm_observations": 50,
+          "high_score_observations": 112,
+          "max_risk": 1.0,
+          "first_alarm": "2020-07-08T15:53:44",
+          "matched_episode_id": 220,
+          "warning_minutes": 96.26666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 726,
+          "alarm_observations": 726,
+          "high_score_observations": 726,
+          "max_risk": 1.0,
+          "first_alarm": "2020-07-15T12:30:05",
+          "matched_episode_id": 234,
+          "warning_minutes": 119.91666666666667,
+          "status": "detected"
+        },
+        {
+          "observations": 0,
+          "alarm_observations": 0,
+          "high_score_observations": 0,
+          "max_risk": null,
+          "first_alarm": null,
+          "matched_episode_id": null,
+          "warning_minutes": null,
+          "status": "no_observations"
+        }
+      ],
+      "threshold": 0.62
+    }
+  }
+}

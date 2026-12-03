@@ -3,7 +3,7 @@ name = "nianetvae"
 version = "2.0.0"
 description = "Controlled MetroPT predictive-maintenance model comparison and NiaNetVAE search"
 authors = ["Sašo Pavlič <saso.pavlic3@gmail.com>"]
-license = "MIT"
+license = "LicenseRef-Proprietary"
 readme = "README.md"
 packages = [{ include = "nianetvae", from = "src" }]
 
