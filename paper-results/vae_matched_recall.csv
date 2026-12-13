@@ -1,0 +1,5 @@
+workflow_id,architecture,policy,threshold,detected,failures,coverage_percent,alarm_episodes
+vae_static,Fixed,Static,0.70,10,16,29.02,479
+vae_per_maintenance,Fixed,Adapted,0.48,10,16,27.84,481
+nianetvae_static,Selected,Static,0.78,10,16,25.98,395
+nianetvae_per_maintenance,Selected,Adapted,0.62,10,16,18.75,312

@@ -1,0 +1,8 @@
+workflow_id,workflow,threshold,early_targets_met,later_detected,later_failures,later_coverage_percent,later_false_per_day
+iforest_static,Static Isolation Forest,0.18,Yes,6,8,18.24,8.550
+iforest_per_maintenance,Adapted Isolation Forest,0.18,Yes,6,8,18.80,9.773
+sae_static,Static SAE,0.74,No,5,8,49.56,4.999
+vae_static,Static VAE,0.92,No,3,8,17.39,1.973
+nianetvae_per_maintenance,Selected and adapted VAE (SAVA),0.78,No,3,8,8.80,1.342
+vae_per_maintenance,Adapted fixed VAE,0.74,No,4,8,10.90,1.868
+nianetvae_static,Static selected VAE,0.66,No,7,8,41.72,4.354

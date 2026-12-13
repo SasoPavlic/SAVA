@@ -6,6 +6,18 @@ The study compares SAVA with static and adapted Isolation Forest, a static spars
 
 The [release README](../README.md) maps the paper tables to the result files. The [workflow validation](../paper-results/provenance/workflow_validation.json) and [VAE validation](../paper-results/provenance/vae_validation.json) record which checks passed. The [paired comparisons](../paper-results/vae_contrasts.csv) give warning-time differences for failures detected by both workflows.
 
+## Check the comparisons
+
+The CSV summaries use the precision shown in the paper. The supporting files below let you check the comparisons without training the models again. SAVA appears as `nianetvae_per_maintenance` in the exports.
+
+**Table 7.** The [grouping records](../paper-results/alarm_grouping.json) list notifications, false notifications and detected failures for each rule. A zero gap means separate episodes. Otherwise, consecutive episodes form one notification if the gap is strictly shorter than the specified interval within the same continuous evaluation segment and cycle. Divide false notifications by `far.total_days` in the [event metrics](../paper-results/workflows/iforest_static/event_metrics.json) to get the rate per evaluated day. The percentage change uses Static Isolation Forest as the reference.
+
+**Table 10.** In each VAE's [threshold sweep](../paper-results/workflows/), keep rows with `tp = 10`, take the lowest coverage and break ties with the lower threshold. The episode count is `tp + fp`. Each row in the [matched comparison](../paper-results/vae_matched_recall.csv) gives the workflow directory name. The four models can detect different failures.
+
+**Table 11.** The [chronological comparison](../paper-results/threshold_transfer.json) gives each workflow's early threshold sweep, selection outcome and later counts. The split is at the end of the eighth failure. The target column in the CSV refers to the early period. For the later period, use `tp` for detections and divide `false_episodes` by the evaluated duration in days (`total_points × 10 / 86400`). The study targets are recall of at least 60% and coverage below 20%.
+
+The [sensitivity check](../paper-results/threshold_sensitivity.json) contains eight entries per workflow in chronological order. Entry one uses the first failure for threshold selection and evaluates the remaining record. Entry eight reproduces the later results in Table 11. The evaluation periods differ across entries.
+
 ## Reproduce the comparisons on Arnes
 
 Use the MetroPT input identified by the [data contract](../paper-results/data_contract.json), the recorded container images and a fresh output directory. The paper-results folder contains summaries. To repeat model fitting or inference, supply the sensor data and generate or supply the required checkpoints.

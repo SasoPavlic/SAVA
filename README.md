@@ -2,7 +2,9 @@
 
 A railway compressor can run differently after a failure. Can a warning model keep up with those changes? SAVA (Selection and Adaptation of Variational Autoencoders) learns to reconstruct sequences of sensor readings from the compressor. Persistent reconstruction errors can trigger a warning. SAVA searches for a recurrent network architecture once, then updates its weights as operating data become available between reported failures.
 
-We tested SAVA on the full MetroPT-3 record from a metro train in Porto. SAVA and Static Isolation Forest each warned before 10 of the 16 reported failures. SAVA raised 2.27 false alarms per evaluated day, compared with 4.46 for the forest. SAVA spent more time under alarm, covering 18.75% of readings compared with 12.03% for the forest. These results come from one seed, with alarm thresholds selected on the evaluated record.
+We tested SAVA on the MetroPT-3 record from a metro train in Porto. With thresholds chosen on the full record, SAVA and Static Isolation Forest each detected 10 of 16 failures. SAVA raised fewer but longer alarms, covering 18.75% of readings compared with 12.03% for the forest. When we grouped alarms less than 30 minutes apart, the forest produced fewer false notifications per day.
+
+At ten detections, fine-tuning the selected architecture reduced alarm episodes from 395 to 312. The count changed little for the fixed architecture. Choosing a threshold for later operation proved more difficult. With thresholds set on the first eight failures, SAVA detected three of the last eight. Both forests detected six and kept coverage below 20%. The study used one compressor record and one random seed.
 
 ## Explore the results
 
@@ -11,11 +13,13 @@ You can open the result files directly on GitHub.
 | If you want to see… | Start here |
 | --- | --- |
 | How SAVA compares with the four baselines | [Workflow comparison](paper-results/workflow_comparison.csv). Read `tp` for failures detected, `far_per_day` for false alarms per day and `coverage_percent` for the share of readings under alarm. |
-| What changes when the network updates its weights | [Four VAE conditions](paper-results/vae_conditions.csv). For the selected architecture, updates reduced alarm episodes from 395 to 312. Both versions detected ten failures, eight in common. |
+| How recurring alarms affect the comparison | [Table 7 · Alarm grouping](paper-results/alarm_grouping.csv) compares SAVA and Static Isolation Forest with separate episodes and with gaps under 5, 10 or 30 minutes. |
+| What changes when the network updates its weights | [Table 9 · Four VAE conditions](paper-results/vae_conditions.csv) uses each model's original threshold. [Table 10 · Matched recall](paper-results/vae_matched_recall.csv) compares all four at ten detections. |
+| Whether thresholds transfer to later cycles | [Table 11 · Threshold transfer](paper-results/threshold_transfer.csv) shows the thresholds selected on the first eight failures and results on the last eight for all seven workflows. |
 | Which failures received a warning, and how early | [Failures by workflow](paper-results/failures_by_workflow.json). For timing differences between VAE variants, the [paired comparisons](paper-results/vae_contrasts.csv) use the failures both detected. |
 | Which architecture the search chose | [Selected network](paper-results/selected_architecture.json) and [objectives for all candidates](paper-results/search_objectives.csv). |
 
-On Linux, run `sha256sum -c paper-results/SHA256SUMS` from the repository root to check your downloaded results.
+The [study guide](docs/STATUS.md#check-the-comparisons) explains how to check these tables against the saved results. On Linux, run `sha256sum -c paper-results/SHA256SUMS` from the repository root to verify the downloaded files.
 
 ## Run a MetroPT experiment locally
 

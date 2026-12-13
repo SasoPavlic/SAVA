@@ -1,0 +1,142 @@
+{
+  "iforest_static": [
+    {
+      "gap_minutes": 0,
+      "notifications": 620,
+      "false_notifications": 592,
+      "detected": [
+        "#4",
+        "#6",
+        "#7",
+        "#8",
+        "#9+#10",
+        "#11",
+        "#12+#13",
+        "#14",
+        "#19",
+        "#20"
+      ]
+    },
+    {
+      "gap_minutes": 5,
+      "notifications": 498,
+      "false_notifications": 474,
+      "detected": [
+        "#4",
+        "#6",
+        "#7",
+        "#8",
+        "#9+#10",
+        "#11",
+        "#12+#13",
+        "#14",
+        "#19",
+        "#20"
+      ]
+    },
+    {
+      "gap_minutes": 10,
+      "notifications": 359,
+      "false_notifications": 345,
+      "detected": [
+        "#4",
+        "#6",
+        "#7",
+        "#8",
+        "#9+#10",
+        "#11",
+        "#12+#13",
+        "#14",
+        "#19",
+        "#20"
+      ]
+    },
+    {
+      "gap_minutes": 30,
+      "notifications": 221,
+      "false_notifications": 209,
+      "detected": [
+        "#4",
+        "#6",
+        "#7",
+        "#8",
+        "#9+#10",
+        "#11",
+        "#12+#13",
+        "#14",
+        "#19",
+        "#20"
+      ]
+    }
+  ],
+  "nianetvae_per_maintenance": [
+    {
+      "gap_minutes": 0,
+      "notifications": 312,
+      "false_notifications": 301,
+      "detected": [
+        "#2+#3",
+        "#4",
+        "#7",
+        "#8",
+        "#11",
+        "#12+#13",
+        "#14",
+        "#15",
+        "#19",
+        "#20"
+      ]
+    },
+    {
+      "gap_minutes": 5,
+      "notifications": 300,
+      "false_notifications": 289,
+      "detected": [
+        "#2+#3",
+        "#4",
+        "#7",
+        "#8",
+        "#11",
+        "#12+#13",
+        "#14",
+        "#15",
+        "#19",
+        "#20"
+      ]
+    },
+    {
+      "gap_minutes": 10,
+      "notifications": 287,
+      "false_notifications": 276,
+      "detected": [
+        "#2+#3",
+        "#4",
+        "#7",
+        "#8",
+        "#11",
+        "#12+#13",
+        "#14",
+        "#15",
+        "#19",
+        "#20"
+      ]
+    },
+    {
+      "gap_minutes": 30,
+      "notifications": 267,
+      "false_notifications": 257,
+      "detected": [
+        "#2+#3",
+        "#4",
+        "#7",
+        "#8",
+        "#11",
+        "#12+#13",
+        "#14",
+        "#15",
+        "#19",
+        "#20"
+      ]
+    }
+  ]
+}
